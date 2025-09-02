@@ -18,6 +18,7 @@ __all__ = [
     "set_sequences",
     "get_alignment",
     "set_alignment",
+    "_convert_to_sequence",
 ]
 
 

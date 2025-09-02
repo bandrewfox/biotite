@@ -1,0 +1,15 @@
+CLUSTAL W (1.82)
+
+
+dna_seq1        ACGCTACGTT
+dna_seq2        ACGTAAGCCT
+rna_seq         ACGUAAGCCT
+ambiguous_rna   ACGUNN----
+                **** * **
+
+
+dna_seq1        GCGCTACGTT
+dna_seq2        GCGTAAGCCT
+rna_seq         GCGUAAGCCT
+ambiguous_rna   GCGUNN----
+                **** * **
